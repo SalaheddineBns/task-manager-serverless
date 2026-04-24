@@ -1,0 +1,22 @@
+# Environment variables (contain sensitive ARNs and credentials)
+.env
+*.env
+.env.*
+
+# AWS credentials and sensitive config
+.aws/
+credentials
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Lambda deployment packages (build artifacts)
+*.zip
+
+# Temporary/test files
+test.txt
+*.log
+
+# macOS
+.DS_Store
