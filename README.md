@@ -4,6 +4,8 @@ Practical companion code for the Medium article: [Build a Serverless Task Manage
 
 ## Architecture
 
+![Architecture](images/image.png)
+
 ```
 Client → API Gateway → Lambda Functions → DynamoDB
                                        → SNS (notifications)
